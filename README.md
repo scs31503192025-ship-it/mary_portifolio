@@ -23,5 +23,4 @@ A three-page personal portfolio built with HTML and CSS. It introduces me, my st
 - Add screenshots and links for my projects
 - Add a dark mode
 
-## Credits
-Built with help from an AI assistant (Claude).
+
